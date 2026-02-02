@@ -1,0 +1,12 @@
+{
+  "name": "Tân Phú Chinese Center ERP",
+  "short_name": "TP ERP",
+  "display": "standalone",
+  "theme_color": "#EF4444",
+  "background_color": "#F8FAFC",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "description": ""
+}
